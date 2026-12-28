@@ -2,28 +2,33 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>Dr. Tali Arviv, MD — Physician-Led Injectable &amp; Aesthetics Training</title>
   <meta name="description" content="Hands-on, anatomy-first Botox, filler, and laser training on live patients in Tampa &amp; Miami. Taught by Dr. Tali Arviv, MD — board-certified physician who built three Florida clinics, exited to Well Labs+, and has trained 2,000+ practitioners.">
   <meta name="theme-color" content="#234C4A">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://vargani4artem-boop.github.io/tali-arviv/">
-  <link rel="icon" type="image/svg+xml" href="favicon.svg">
 
-  <!-- Open Graph / Social Share (Instagram, LinkedIn, iMessage) -->
+  <!-- TA Monogram Favicons & Apple Touch Icon -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+
+  <!-- Open Graph / Social Link Preview Card -->
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_US">
   <meta property="og:site_name" content="Dr. Tali Arviv, MD — Provider Training">
   <meta property="og:url" content="https://vargani4artem-boop.github.io/tali-arviv/">
   <meta property="og:title" content="Dr. Tali Arviv, MD — Injectable &amp; Device Training for Medical Providers">
   <meta property="og:description" content="Built three clinics. Exited to private equity. Now teaching MDs, NPs, PAs, and RNs hands-on injectable and laser protocols on live patients in Tampa &amp; Miami.">
-  <meta property="og:image" content="https://vargani4artem-boop.github.io/tali-arviv/assets/img/og-cover.jpg">
+  <meta property="og:image" content="https://vargani4artem-boop.github.io/tali-arviv/assets/img/og-cover.jpg?v=20261228b">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Dr. Tali Arviv, MD in white blazer and clinical gloves preparing an injectable syringe">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Dr. Tali Arviv, MD — Physician-Led Injectable Training">
   <meta name="twitter:description" content="Live-patient, anatomy-first injectable and laser training in Tampa &amp; Miami for licensed medical providers.">
-  <meta name="twitter:image" content="https://vargani4artem-boop.github.io/tali-arviv/assets/img/og-cover.jpg">
+  <meta name="twitter:image" content="https://vargani4artem-boop.github.io/tali-arviv/assets/img/og-cover.jpg?v=20261228b">
 
   <!-- LCP Hero Preload -->
   <link rel="preload" as="image" type="image/webp" href="assets/img/hero-tali.webp" fetchpriority="high">
@@ -34,11 +39,13 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"></noscript>
 
-  <link rel="stylesheet" href="styles.css?v=20261228">
+  <link rel="stylesheet" href="styles.css?v=20261228b">
 
-  <!-- Analytics Configuration (Add GA4 & Meta Pixel IDs when ready — auto-initializes cleanly) -->
+  <!-- Site Feature & Analytics Config
+       Set showJointOwnersProgram to false to hide the unconfirmed Joint Clinic Owners block everywhere in 1 line -->
   <script>
-    window.TALI_ANALYTICS_CONFIG = {
+    window.TALI_SITE_CONFIG = {
+      showJointOwnersProgram: true,
       ga4Id: "",        // e.g. "G-XXXXXXXXXX"
       metaPixelId: ""   // e.g. "123456789012345"
     };
@@ -88,26 +95,12 @@
           {
             "@type": "Place",
             "name": "MedSpa Institute — Tampa Campus",
-            "address": {
-              "@type": "PostalAddress",
-              "streetAddress": "11351 Countryway Blvd",
-              "addressLocality": "Tampa",
-              "addressRegion": "FL",
-              "postalCode": "33626",
-              "addressCountry": "US"
-            }
+            "address": { "@type": "PostalAddress", "streetAddress": "11351 Countryway Blvd", "addressLocality": "Tampa", "addressRegion": "FL", "postalCode": "33626", "addressCountry": "US" }
           },
           {
             "@type": "Place",
             "name": "MedSpa Institute — Miami Campus",
-            "address": {
-              "@type": "PostalAddress",
-              "streetAddress": "3250 NE 1st Ave, Suite 504",
-              "addressLocality": "Miami",
-              "addressRegion": "FL",
-              "postalCode": "33137",
-              "addressCountry": "US"
-            }
+            "address": { "@type": "PostalAddress", "streetAddress": "3250 NE 1st Ave, Suite 504", "addressLocality": "Miami", "addressRegion": "FL", "postalCode": "33137", "addressCountry": "US" }
           }
         ]
       },
@@ -128,7 +121,7 @@
 <body>
   <a class="skip-link" href="#main">Skip to main content</a>
 
-  <!-- Sticky Single-Line Header -->
+  <!-- Solid Opaque Sticky Header -->
   <header class="site-header" id="siteHeader">
     <div class="container header-inner">
       <a class="brand" href="#top" aria-label="Dr. Tali Arviv, MD — Home">
@@ -139,12 +132,13 @@
       <nav class="site-nav" aria-label="Primary navigation">
         <a href="#track-record">Track Record</a>
         <a href="#programs">Programs</a>
-        <a href="#clinic-owners">Clinic Owners</a>
+        <a href="#clinic-owners" data-joint-owners-only>Clinic Owners</a>
         <a href="#proof">Press</a>
         <a href="#videos">Videos</a>
       </nav>
 
       <div class="header-actions">
+        <a class="header-phone" href="tel:+18139188888">(813) 918-8888</a>
         <a class="btn btn--primary btn--sm" href="#apply" data-select-role="provider">Apply<span class="hide-xs"> for Training</span></a>
         <button class="menu-toggle" type="button" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileDrawer">
           <span></span>
@@ -165,14 +159,14 @@
       <nav class="mobile-drawer__nav" aria-label="Mobile navigation">
         <a href="#track-record" data-drawer-close>Track Record</a>
         <a href="#programs" data-drawer-close>Training Programs</a>
-        <a href="#clinic-owners" data-drawer-close>For Clinic Owners</a>
-        <a href="#proof" data-drawer-close>Press &amp; Credentials</a>
-        <a href="#videos" data-drawer-close>Interviews</a>
+        <a href="#clinic-owners" data-drawer-close data-joint-owners-only>For Clinic Owners</a>
+        <a href="#proof" data-drawer-close>Press &amp; Media</a>
+        <a href="#videos" data-drawer-close>Videos</a>
         <a href="#apply" data-drawer-close>Apply / Contact</a>
       </nav>
       <div class="mobile-drawer__foot">
-        <a class="btn btn--primary btn--full" href="#apply" data-drawer-close data-select-role="provider">Training for Providers</a>
-        <a class="mobile-drawer__phone" href="tel:+18139188888">(813) 918-8888</a>
+        <a class="btn btn--primary btn--full" href="#apply" data-drawer-close data-select-role="provider">Apply for Training</a>
+        <a class="mobile-drawer__phone" href="tel:+18139188888">Call (813) 918-8888</a>
         <a class="mobile-drawer__email" href="mailto:drarviv@medspa-institute.com">drarviv@medspa-institute.com</a>
       </div>
     </div>
@@ -180,10 +174,10 @@
 
   <main id="main">
 
-    <!-- 1. HERO (FIRST SCREEN) -->
+    <!-- 1. HERO (MOBILE: HEADLINE -> PHOTO IMMEDIATELY -> COPY & CTA) -->
     <section class="hero" id="top">
       <div class="container hero__grid">
-        <div class="hero__copy">
+        <div class="hero__head">
           <p class="eyebrow">
             <span class="eyebrow__dot" aria-hidden="true"></span>
             Board-Certified Physician &middot; Live-Patient Training &middot; Florida
@@ -193,32 +187,6 @@
             <span class="hero__name">Dr. Tali Arviv, MD</span>
             <span class="hero__positioning">A physician who built three clinics, sold to private equity, and now trains providers in injectables at the standard she set in her own practices.</span>
           </h1>
-
-          <p class="hero__sub">
-            <strong>Built it. Sold it. Now teaching it.</strong>
-            Hands-on, anatomy-first injectable and device training on live patients for MDs, DOs, NPs, PAs, and RNs in Tampa and Miami.
-          </p>
-
-          <div class="hero__cta">
-            <a class="btn btn--primary btn--lg" href="#programs" data-select-role="provider">
-              Training for Providers
-              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-              </svg>
-            </a>
-            <a class="btn btn--ghost-link" href="#clinic-owners">
-              For clinic owners
-              <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-              </svg>
-            </a>
-          </div>
-
-          <ul class="hero__proof-list" aria-label="Key clinical credentials">
-            <li>ABIM Board-Certified MD</li>
-            <li>2,000+ Practitioners Trained</li>
-            <li>Anatomy-First on Live Patients</li>
-          </ul>
         </div>
 
         <div class="hero__media">
@@ -233,10 +201,38 @@
             </figcaption>
           </figure>
         </div>
+
+        <div class="hero__details">
+          <p class="hero__sub">
+            <strong>Built it. Sold it. Now teaching it.</strong>
+            Hands-on, anatomy-first injectable and device training on live patients for MDs, DOs, NPs, PAs, and RNs in Tampa and Miami.
+          </p>
+
+          <div class="hero__cta">
+            <a class="btn btn--primary btn--lg" href="#programs" data-select-role="provider">
+              Training for Providers
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <a class="btn btn--ghost-link" href="#clinic-owners" data-joint-owners-only>
+              For clinic owners
+              <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </div>
+
+          <ul class="hero__proof-list" aria-label="Key clinical credentials">
+            <li>ABIM Board-Certified MD</li>
+            <li>2,000+ Practitioners Trained</li>
+            <li>Anatomy-First on Live Patients</li>
+          </ul>
+        </div>
       </div>
     </section>
 
-    <!-- 2. TRACK RECORD IN NUMBERS + FIRST-PERSON CLINICAL STORY -->
+    <!-- 2. TRACK RECORD IN NUMBERS (SINGLE STATS SECTION, ZERO EMPTY CELLS) + REAL CONSULTATION PHOTO -->
     <section class="section section--linen" id="track-record">
       <div class="container">
         <div class="numbers-ribbon" aria-label="Career milestones in numbers">
@@ -260,7 +256,7 @@
             <span class="num-item__label">Exited to Well Labs+</span>
             <span class="num-item__note">PE exit &middot; Still Medical Director</span>
           </div>
-          <div class="num-item">
+          <div class="num-item num-item--wide">
             <span class="num-item__value">2,000+</span>
             <span class="num-item__label">Graduates trained</span>
             <span class="num-item__note">Live-patient clinical standard</span>
@@ -270,8 +266,8 @@
         <div class="story-split">
           <div class="story-split__media">
             <picture>
-              <source srcset="assets/img/gloves-tali.webp" type="image/webp">
-              <img src="assets/img/gloves-tali.jpg" alt="Dr. Tali Arviv, MD putting on pink clinical gloves before patient care" width="1080" height="720" loading="lazy" decoding="async">
+              <source srcset="assets/img/story-visit.webp" type="image/webp">
+              <img src="assets/img/story-visit.jpg" alt="Dr. Tali Arviv, MD in her embroidered white lab coat during a real patient consultation" width="960" height="720" loading="eager" decoding="sync">
             </picture>
           </div>
           <div class="story-split__body">
@@ -294,7 +290,7 @@
       </div>
     </section>
 
-    <!-- 3. TRAINING FOR MEDICAL PROVIDERS -->
+    <!-- 3. TRAINING FOR MEDICAL PROVIDERS (4 LIVE-PHOTO CARDS + TRAINING DAY VIDEO + LARGE CAMPUS CARDS) -->
     <section class="section" id="programs">
       <div class="container">
         <div class="section-head">
@@ -310,122 +306,185 @@
         <div class="programs-grid">
           <!-- Program 1 -->
           <article class="program-card">
-            <div class="program-card__top">
-              <span class="program-card__num">01</span>
+            <div class="program-card__media">
+              <picture>
+                <source srcset="assets/img/prog-botox.webp" type="image/webp">
+                <img src="assets/img/prog-botox.jpg" alt="Dr. Tali Arviv, MD supervising hands-on facial injection on a live model with a student clinician" width="960" height="600" loading="eager" decoding="sync">
+              </picture>
               <span class="program-card__pill">Live Patients &middot; 1 Day</span>
             </div>
-            <h3 class="program-card__title">Botox &amp; Neurotoxin Certification</h3>
-            <p class="program-card__desc">
-              Master safe, predictable neuromodulator outcomes from day one &mdash; facial muscle dynamics, dilution, dosing logic, patient screening, and complication prevention on consenting live patients.
-            </p>
-            <dl class="program-meta">
-              <div>
-                <dt>Who it&rsquo;s for</dt>
-                <dd>MDs, DOs, NPs, PAs &amp; RNs (within state scope)</dd>
+            <div class="program-card__body">
+              <div class="program-card__head">
+                <span class="program-card__num">01</span>
+                <h3 class="program-card__title">Botox &amp; Neurotoxin Certification</h3>
               </div>
-              <div>
-                <dt>Format</dt>
-                <dd>Hands-on live patients &middot; Anatomy-first clinical supervision</dd>
+              <p class="program-card__desc">
+                Master safe, predictable neuromodulator outcomes from day one &mdash; facial muscle dynamics, dilution, dosing logic, patient screening, and complication prevention on consenting live patients.
+              </p>
+              <dl class="program-meta">
+                <div>
+                  <dt>Who it&rsquo;s for</dt>
+                  <dd>MDs, DOs, NPs, PAs &amp; RNs (within state scope)</dd>
+                </div>
+                <div>
+                  <dt>Format</dt>
+                  <dd>Hands-on live patients &middot; Anatomy-first supervision</dd>
+                </div>
+                <div>
+                  <dt>Duration</dt>
+                  <dd>1 full clinical day intensive</dd>
+                </div>
+              </dl>
+              <div class="program-card__foot">
+                <a class="btn btn--primary btn--full" href="#apply" data-select-program="Botox & Neurotoxin Certification (1 Day)">Apply for Botox Certification</a>
               </div>
-              <div>
-                <dt>Duration</dt>
-                <dd>1 full clinical day intensive</dd>
-              </div>
-            </dl>
-            <div class="program-card__foot">
-              <a class="btn btn--primary btn--full" href="#apply" data-select-program="Botox & Neurotoxin Certification (1 Day)">Apply for Botox Certification</a>
             </div>
           </article>
 
           <!-- Program 2 -->
           <article class="program-card program-card--featured">
-            <div class="program-card__top">
-              <span class="program-card__num">02</span>
+            <div class="program-card__media">
+              <picture>
+                <source srcset="assets/img/prog-nurse.webp" type="image/webp">
+                <img src="assets/img/prog-nurse.jpg" alt="MedSpa Institute hands-on training classroom and clinical stations in session" width="960" height="600" loading="eager" decoding="sync">
+              </picture>
               <span class="program-card__pill program-card__pill--accent">Most Requested</span>
             </div>
-            <h3 class="program-card__title">Nurse Injector Pathway</h3>
-            <p class="program-card__desc">
-              A clear bridge from bedside nursing to confident aesthetic practice. Build clinical judgment across facial anatomy, neurotoxins, dermal fillers, consultations, charting, and real-floor readiness.
-            </p>
-            <dl class="program-meta">
-              <div>
-                <dt>Who it&rsquo;s for</dt>
-                <dd>Registered Nurses (RNs) &amp; Nurse Practitioners (NPs)</dd>
+            <div class="program-card__body">
+              <div class="program-card__head">
+                <span class="program-card__num">02</span>
+                <h3 class="program-card__title">Nurse Injector Pathway</h3>
               </div>
-              <div>
-                <dt>Format</dt>
-                <dd>Foundational theory + supervised live-patient campus days</dd>
+              <p class="program-card__desc">
+                A clear bridge from bedside nursing to confident aesthetic practice. Build clinical judgment across facial anatomy, neurotoxins, dermal fillers, consultations, charting, and real-floor readiness.
+              </p>
+              <dl class="program-meta">
+                <div>
+                  <dt>Who it&rsquo;s for</dt>
+                  <dd>Registered Nurses (RNs) &amp; Nurse Practitioners (NPs)</dd>
+                </div>
+                <div>
+                  <dt>Format</dt>
+                  <dd>Foundational theory + supervised live-patient campus days</dd>
+                </div>
+                <div>
+                  <dt>Duration</dt>
+                  <dd>Structured multi-module pathway</dd>
+                </div>
+              </dl>
+              <div class="program-card__foot">
+                <a class="btn btn--primary btn--full" href="#apply" data-select-program="Nurse Injector Pathway">Apply for Nurse Injector Pathway</a>
               </div>
-              <div>
-                <dt>Duration</dt>
-                <dd>Structured multi-module pathway</dd>
-              </div>
-            </dl>
-            <div class="program-card__foot">
-              <a class="btn btn--primary btn--full" href="#apply" data-select-program="Nurse Injector Pathway">Apply for Nurse Injector Pathway</a>
             </div>
           </article>
 
           <!-- Program 3 -->
           <article class="program-card">
-            <div class="program-card__top">
-              <span class="program-card__num">03</span>
+            <div class="program-card__media">
+              <picture>
+                <source srcset="assets/img/prog-advanced.webp" type="image/webp">
+                <img src="assets/img/prog-advanced.jpg" alt="Precision facial anatomy vector mapping on a live patient before advanced injectable placement" width="960" height="600" loading="eager" decoding="sync">
+              </picture>
               <span class="program-card__pill">Physician-Led Mastery</span>
             </div>
-            <h3 class="program-card__title">Advanced Injectable Techniques</h3>
-            <p class="program-card__desc">
-              Designed for clinicians ready for complex cases: full-face structural balancing, cannula vs. needle strategy, biostimulators, vascular danger zones, and vascular occlusion management protocols.
-            </p>
-            <dl class="program-meta">
-              <div>
-                <dt>Who it&rsquo;s for</dt>
-                <dd>Practicing Physicians (MDs/DOs), NPs &amp; PAs</dd>
+            <div class="program-card__body">
+              <div class="program-card__head">
+                <span class="program-card__num">03</span>
+                <h3 class="program-card__title">Advanced Injectable Techniques</h3>
               </div>
-              <div>
-                <dt>Format</dt>
-                <dd>Small-group physician-led live-patient practicum</dd>
+              <p class="program-card__desc">
+                Designed for clinicians ready for complex cases: full-face structural balancing, cannula vs. needle strategy, biostimulators, vascular danger zones, and vascular occlusion management protocols.
+              </p>
+              <dl class="program-meta">
+                <div>
+                  <dt>Who it&rsquo;s for</dt>
+                  <dd>Practicing Physicians (MDs/DOs), NPs &amp; PAs</dd>
+                </div>
+                <div>
+                  <dt>Format</dt>
+                  <dd>Small-group physician-led live-patient practicum</dd>
+                </div>
+                <div>
+                  <dt>Duration</dt>
+                  <dd>1&ndash;2 day advanced clinical intensive</dd>
+                </div>
+              </dl>
+              <div class="program-card__foot">
+                <a class="btn btn--primary btn--full" href="#apply" data-select-program="Advanced Injectable Techniques">Apply for Advanced Injectables</a>
               </div>
-              <div>
-                <dt>Duration</dt>
-                <dd>1&ndash;2 day advanced clinical intensive</dd>
-              </div>
-            </dl>
-            <div class="program-card__foot">
-              <a class="btn btn--primary btn--full" href="#apply" data-select-program="Advanced Injectable Techniques">Apply for Advanced Injectables</a>
             </div>
           </article>
 
           <!-- Program 4 -->
           <article class="program-card">
-            <div class="program-card__top">
-              <span class="program-card__num">04</span>
+            <div class="program-card__media">
+              <picture>
+                <source srcset="assets/img/prog-laser.webp" type="image/webp">
+                <img src="assets/img/prog-laser.jpg" alt="Dr. Tali Arviv, MD wearing pink clinical gloves performing CO2 laser resurfacing on a live patient" width="960" height="600" loading="eager" decoding="sync">
+              </picture>
               <span class="program-card__pill">Clinical Floor Devices</span>
             </div>
-            <h3 class="program-card__title">Laser &amp; Energy-Based Device Training</h3>
-            <p class="program-card__desc">
-              Taught from 10+ years as a laser technician and 12+ years as a physician: light-tissue physics, Fitzpatrick skin-type safety, resurfacing, pigment/vascular settings, and combination planning.
-            </p>
-            <dl class="program-meta">
-              <div>
-                <dt>Who it&rsquo;s for</dt>
-                <dd>Licensed medical providers &amp; clinical aesthetic practitioners</dd>
+            <div class="program-card__body">
+              <div class="program-card__head">
+                <span class="program-card__num">04</span>
+                <h3 class="program-card__title">Laser &amp; Energy-Based Device Training</h3>
               </div>
-              <div>
-                <dt>Format</dt>
-                <dd>Hands-on clinical floor training on medspa-grade platforms</dd>
+              <p class="program-card__desc">
+                Taught from 10+ years as a laser technician and 12+ years as a physician: light-tissue physics, Fitzpatrick skin-type safety, CO2 resurfacing, pigment/vascular settings, and combination planning.
+              </p>
+              <dl class="program-meta">
+                <div>
+                  <dt>Who it&rsquo;s for</dt>
+                  <dd>Licensed medical providers &amp; clinical aesthetic practitioners</dd>
+                </div>
+                <div>
+                  <dt>Format</dt>
+                  <dd>Hands-on clinical floor training on medspa-grade platforms</dd>
+                </div>
+                <div>
+                  <dt>Duration</dt>
+                  <dd>1&ndash;2 day modular device intensive</dd>
+                </div>
+              </dl>
+              <div class="program-card__foot">
+                <a class="btn btn--primary btn--full" href="#apply" data-select-program="Laser & Energy-Based Device Training">Apply for Device Training</a>
               </div>
-              <div>
-                <dt>Duration</dt>
-                <dd>1&ndash;2 day modular device intensive</dd>
-              </div>
-            </dl>
-            <div class="program-card__foot">
-              <a class="btn btn--primary btn--full" href="#apply" data-select-program="Laser & Energy-Based Device Training">Apply for Device Training</a>
             </div>
           </article>
         </div>
 
-        <!-- RESERVED SLOT: Upcoming Cohort Dates (activate once Dr. Arviv confirms exact calendar dates)
+        <!-- Real Training Day Video Spotlight inside Training Section -->
+        <div class="training-film">
+          <div class="video-player video-player--feature" data-mp4-src="https://assets.cdn.filesafe.space/nUQBrXtcFijYkVq2bnOw/media/6a0b5fd88d08689eb2d1da53.mp4" data-video-title="Inside a Training Day at MedSpa Institute with Dr. Tali Arviv, MD">
+            <picture>
+              <source srcset="assets/img/video-training-day.webp" type="image/webp">
+              <img src="assets/img/video-training-day.jpg" alt="Dr. Tali Arviv, MD in white coat welcoming students inside MedSpa Institute" width="960" height="540" loading="eager" decoding="sync">
+            </picture>
+            <button class="video-play-btn" type="button" aria-label="Play training day video at MedSpa Institute">
+              <span class="video-overlay">
+                <span class="video-overlay__kicker">Inside MedSpa Institute &middot; 0:49</span>
+                <span class="video-overlay__title">Tour a Real Hands-On Training Day With Dr. Tali Arviv</span>
+                <span class="video-play-btn__pill">
+                  <svg width="15" height="15" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                    <path d="M6.5 4.2L15.8 10L6.5 15.8V4.2Z" fill="currentColor"/>
+                  </svg>
+                  <span>Watch training day</span>
+                </span>
+              </span>
+            </button>
+          </div>
+          <div class="training-film__copy">
+            <p class="eyebrow">Real Campus Environment</p>
+            <h3 class="training-film__title">See the clinical floor before you enroll.</h3>
+            <p>Small-group sessions run on a rolling basis at our Florida-licensed campuses in Tampa and Miami. Apply below to receive the next available dates, license prerequisites, and tuition breakdown.</p>
+            <div class="training-film__actions">
+              <a class="btn btn--primary" href="#apply" data-select-role="provider">Request Upcoming Dates</a>
+              <a class="btn btn--outline-dark" href="tel:+18139188888">Call (813) 918-8888</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- RESERVED SLOT: Upcoming Cohort Dates (Phase 2 — activate once Dr. Arviv confirms exact calendar dates)
         <div class="dates-bar" id="upcomingDates">
           <div class="dates-bar__head">
             <h3>Upcoming Tampa &amp; Miami Training Dates</h3>
@@ -437,50 +496,53 @@
         </div>
         -->
 
-        <!-- Real Florida Clinical Training Floors + Rolling Cohort Note -->
-        <div class="campuses-bar">
-          <div class="campus-mini">
-            <picture>
-              <source srcset="assets/img/campus-tampa.webp" type="image/webp">
-              <img src="assets/img/campus-tampa.jpg" alt="MedSpa Institute Tampa clinical training floor with treatment beds" width="800" height="600" loading="lazy" decoding="async">
-            </picture>
-            <div>
-              <strong>Tampa Campus</strong>
-              <span>11351 Countryway Blvd, Tampa, FL &middot; FL CIE #12817</span>
+        <!-- LARGE FULL-WIDTH CAMPUS CARDS (Part 1 Item 4) -->
+        <div class="campuses-grid" aria-label="Florida training campuses">
+          <article class="campus-card">
+            <div class="campus-card__media">
+              <picture>
+                <source srcset="assets/img/campus-tampa.webp" type="image/webp">
+                <img src="assets/img/campus-tampa.jpg" alt="MedSpa Institute Tampa clinical training floor with three treatment beds" width="1040" height="650" loading="eager" decoding="sync">
+              </picture>
+              <span class="campus-card__badge">Est. 2003 &middot; FL CIE #12817</span>
             </div>
-          </div>
-          <div class="campus-mini">
-            <picture>
-              <source srcset="assets/img/campus-miami.webp" type="image/webp">
-              <img src="assets/img/campus-miami.jpg" alt="MedSpa Institute Miami Midtown clinical procedure room" width="800" height="600" loading="lazy" decoding="async">
-            </picture>
-            <div>
-              <strong>Miami Midtown Campus</strong>
-              <span>3250 NE 1st Ave, Suite 504, Miami, FL &middot; FL CIE #12816</span>
+            <div class="campus-card__body">
+              <h3>Tampa &mdash; Westchase Campus</h3>
+              <p class="campus-card__addr">11351 Countryway Blvd, Tampa, FL 33626</p>
+              <p class="campus-card__desc">Our original clinical training floor: three dedicated treatment rooms built for small-group, live-patient hands-on supervision.</p>
+              <a class="campus-card__phone" href="tel:+18139188888">Admissions: (813) 918-8888</a>
             </div>
-          </div>
-          <div class="campus-note">
-            <p><strong>Small-group rolling schedule.</strong> Apply below and our team will send the next available Tampa and Miami dates, prerequisites, and tuition details directly.</p>
-          </div>
+          </article>
+
+          <article class="campus-card">
+            <div class="campus-card__media">
+              <picture>
+                <source srcset="assets/img/campus-miami.webp" type="image/webp">
+                <img src="assets/img/campus-miami.jpg" alt="MedSpa Institute Miami Midtown clinical procedure suite" width="1040" height="650" loading="eager" decoding="sync">
+              </picture>
+              <span class="campus-card__badge">Est. 2017 &middot; FL CIE #12816</span>
+            </div>
+            <div class="campus-card__body">
+              <h3>Miami &mdash; Midtown Campus</h3>
+              <p class="campus-card__addr">3250 NE 1st Ave, Suite 504, Miami, FL 33137</p>
+              <p class="campus-card__desc">Full clinical suite build-out serving South Florida physicians, NPs, PAs, and nurses with live-patient injectable and laser instruction.</p>
+              <a class="campus-card__phone" href="tel:+18139188888">Admissions: (813) 918-8888</a>
+            </div>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- 4. JOINT PROGRAM FOR CLINIC OWNERS (CONCISE 1-LINE COLLABORATION WITH DR. LARISA BERDNIKOVA) -->
-    <section class="section section--tight" id="clinic-owners">
+    <!-- =======================================================================
+         START OPTIONAL BLOCK: JOINT PROGRAM FOR CLINIC OWNERS (WITH DR. LARISA BERDNIKOVA)
+         To remove cleanly if not confirmed by Dr. Arviv:
+         Option A: Set window.TALI_SITE_CONFIG.showJointOwnersProgram = false in <head>
+         Option B: Delete this <section> block (zero side effects on layout)
+         NO photos of Larisa here per brief.
+         ======================================================================= -->
+    <section class="section section--tight" id="clinic-owners" data-joint-owners-only>
       <div class="container">
         <div class="owners-strip">
-          <div class="owners-strip__avatars" aria-hidden="true">
-            <picture>
-              <source srcset="assets/img/avatar-tali.webp" type="image/webp">
-              <img src="assets/img/avatar-tali.jpg" alt="" width="280" height="280" loading="lazy" decoding="async">
-            </picture>
-            <picture>
-              <source srcset="assets/img/avatar-larisa.webp" type="image/webp">
-              <img src="assets/img/avatar-larisa.jpg" alt="" width="280" height="280" loading="lazy" decoding="async">
-            </picture>
-          </div>
-
           <div class="owners-strip__copy">
             <p class="eyebrow eyebrow--warm">For Clinic &amp; MedSpa Owners &middot; Joint Program</p>
             <h2 class="owners-strip__title">Building, scaling, and profiting from a medical spa &mdash; together with Dr. Larisa Berdnikova, MD.</h2>
@@ -488,15 +550,15 @@
               For clinic owners, Dr. Tali Arviv partners with medspa growth consultant <strong>Dr. Larisa Berdnikova (MedBusinessAcademy)</strong> on a dedicated joint program: Tali shares her firsthand playbook from building and exiting three clinics, while Larisa leads business development, systems, and clinic profitability.
             </p>
           </div>
-
           <div class="owners-strip__cta">
             <a class="btn btn--outline-dark" href="#apply" data-select-role="owner">Express Interest</a>
           </div>
         </div>
       </div>
     </section>
+    <!-- END OPTIONAL BLOCK: JOINT PROGRAM FOR CLINIC OWNERS -->
 
-    <!-- 5. PROOF: PRESS, VERIFIED FACTS & RESERVED GRADUATE OUTCOMES SLOT -->
+    <!-- 5. PROOF: PRESS & MEDIA ONLY (NO DUPLICATE STATS BAR, ZERO FABRICATED REVIEWS) -->
     <section class="section section--linen" id="proof">
       <div class="container">
         <div class="section-head">
@@ -546,14 +608,7 @@
           </a>
         </div>
 
-        <div class="facts-bar" aria-label="Verified clinical facts">
-          <div><strong>2,000+</strong><span>Practitioners trained</span></div>
-          <div><strong>Since 2003</strong><span>Florida-licensed school</span></div>
-          <div><strong>3 Clinics</strong><span>Tampa, Miami &amp; Ocala</span></div>
-          <div><strong>Oct 2024</strong><span>Exited to Well Labs+</span></div>
-        </div>
-
-        <!-- RESERVED SLOT: Student Testimonials & Case Outcomes (Ready-styled layout — uncomment once Dr. Arviv provides approved student stories)
+        <!-- RESERVED SLOT (Phase 2): Student Testimonials & Case Outcomes (activate once Dr. Arviv supplies approved quotes)
         <div class="testimonials-block" id="graduateStories">
           <div class="testimonials-block__head">
             <p class="eyebrow">Graduate Outcomes</p>
@@ -608,33 +663,37 @@
       </div>
     </section>
 
-    <!-- 7. VIDEOS (LAZY CLICK-TO-PLAY YOUTUBE INTERVIEWS) -->
+    <!-- 7. VIDEOS (CRISP REAL FRAME COVERS WITH TITLES — ZERO BLACK BOXES) -->
     <section class="section" id="videos">
       <div class="container">
         <div class="section-head">
           <div>
             <p class="eyebrow">Watch Dr. Arviv</p>
-            <h2 class="section-title">Hear the philosophy behind the clinical standard.</h2>
+            <h2 class="section-title">Hear the philosophy &mdash; and see the clinical floor.</h2>
           </div>
           <p class="section-head__copy">
-            Two candid conversations on building a multi-location medspa, navigating a private equity exit, and practicing science-led aesthetic medicine.
+            Watch Dr. Arviv explain how she scaled and exited three Florida clinics, and see how 1-on-1 live-patient mentorship works inside MedSpa Institute.
           </p>
         </div>
 
         <div class="videos-grid">
-          <!-- Video 1 -->
+          <!-- Video 1: Real YouTube Founder Interview -->
           <article class="video-card">
-            <div class="video-player" data-yt-id="4YD8F9Uptyk" data-yt-title="Meet the Doctor Who Successfully Scaled and Sold Her Med Spa in Tampa">
+            <div class="video-player" data-yt-id="4YD8F9Uptyk" data-video-title="Meet the Doctor Who Successfully Scaled and Sold Her Med Spa in Tampa">
               <picture>
                 <source srcset="assets/img/video-exit.webp" type="image/webp">
-                <img src="assets/img/video-exit.jpg" alt="Interview with Dr. Tali Arviv: Meet the Doctor Who Successfully Scaled and Sold Her Med Spa in Tampa" width="960" height="540" loading="lazy" decoding="async">
+                <img src="assets/img/video-exit.jpg" alt="Interview cover: Dr. Tali Arviv on scaling and selling her Tampa medical spa to private equity" width="960" height="540" loading="eager" decoding="sync">
               </picture>
-              <button class="video-play-btn" type="button" aria-label="Play video: Meet the Doctor Who Successfully Scaled and Sold Her Med Spa in Tampa">
-                <span class="video-play-btn__pill">
-                  <svg width="16" height="16" viewBox="0 0 20 20" fill="none" aria-hidden="true">
-                    <path d="M6.5 4.2L15.8 10L6.5 15.8V4.2Z" fill="currentColor"/>
-                  </svg>
-                  <span>Play interview</span>
+              <button class="video-play-btn" type="button" aria-label="Play interview: Meet the Doctor Who Successfully Scaled and Sold Her Med Spa in Tampa">
+                <span class="video-overlay">
+                  <span class="video-overlay__kicker">Founder Interview &middot; Raging Agency</span>
+                  <span class="video-overlay__title">How Dr. Tali Arviv Scaled &amp; Sold Her Med Spa to PE</span>
+                  <span class="video-play-btn__pill">
+                    <svg width="15" height="15" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                      <path d="M6.5 4.2L15.8 10L6.5 15.8V4.2Z" fill="currentColor"/>
+                    </svg>
+                    <span>Play interview</span>
+                  </span>
                 </span>
               </button>
             </div>
@@ -646,41 +705,48 @@
             </div>
           </article>
 
-          <!-- Video 2 -->
+          <!-- Video 2: Local Saved MP4 of 1-on-1 Live-Patient Injectable Mentorship (Zero Expiring Links!) -->
           <article class="video-card">
-            <div class="video-player" data-yt-id="TSsbCr9V2_0" data-yt-title="Light Is Medicine: Biology, Lasers and Longevity with Dr. Tali Arviv">
+            <div class="video-player" data-mp4-src="assets/video/injectables-mentorship.mp4" data-video-title="1-on-1 Live-Patient Injectable Training and Mentorship with Dr. Tali Arviv, MD">
               <picture>
-                <source srcset="assets/img/video-science.webp" type="image/webp">
-                <img src="assets/img/video-science.jpg" alt="Dr. Tali Arviv, MD in white coat — Podcast interview Light Is Medicine" width="800" height="450" loading="lazy" decoding="async">
+                <source srcset="assets/img/video-mentorship.webp" type="image/webp">
+                <img src="assets/img/video-mentorship.jpg" alt="Dr. Tali Arviv, MD guiding a clinician during live-patient injectable training" width="960" height="540" loading="eager" decoding="sync">
               </picture>
-              <button class="video-play-btn" type="button" aria-label="Play video: Light Is Medicine with Dr. Tali Arviv">
-                <span class="video-play-btn__pill">
-                  <svg width="16" height="16" viewBox="0 0 20 20" fill="none" aria-hidden="true">
-                    <path d="M6.5 4.2L15.8 10L6.5 15.8V4.2Z" fill="currentColor"/>
-                  </svg>
-                  <span>Play podcast</span>
+              <button class="video-play-btn" type="button" aria-label="Play video: 1-on-1 Live-Patient Injectable Training with Dr. Tali Arviv">
+                <span class="video-overlay">
+                  <span class="video-overlay__kicker">Hands-On Teaching &middot; MedSpa Institute</span>
+                  <span class="video-overlay__title">1-on-1 Live-Patient Injectable Training &amp; Mentorship</span>
+                  <span class="video-play-btn__pill">
+                    <svg width="15" height="15" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                      <path d="M6.5 4.2L15.8 10L6.5 15.8V4.2Z" fill="currentColor"/>
+                    </svg>
+                    <span>Play training clip</span>
+                  </span>
                 </span>
               </button>
             </div>
             <div class="video-card__body">
-              <span class="video-card__meta">Podcast Interview &middot; Sowing Prosperity</span>
-              <h3 class="video-card__title">Light Is Medicine: Biology, Energy Devices &amp; Longevity</h3>
-              <p class="video-card__text">Drawing on 10+ years as a laser technician and her background in internal medicine, Dr. Arviv unpacks how light, tissue biology, and evidence-based care shape modern aesthetics.</p>
-              <a class="text-link" href="https://www.youtube.com/watch?v=TSsbCr9V2_0" target="_blank" rel="noopener noreferrer">Watch on YouTube &#8599;</a>
+              <span class="video-card__meta">Live-Patient Mentorship &middot; MedSpa Institute</span>
+              <h3 class="video-card__title">1-on-1 Injectable Training: Why Anatomy &amp; Mentorship Beat Weekend Courses</h3>
+              <p class="video-card__text">Dr. Arviv walks through why supervised live-patient practice, safety protocols, and side-by-side physician mentorship build clinical confidence faster than short weekend courses.</p>
+              <div class="video-card__links">
+                <a class="text-link" href="https://www.youtube.com/watch?v=eZbYFH7drfc" target="_blank" rel="noopener noreferrer">Voluma &amp; Threads Demo &#8599;</a>
+                <a class="text-link" href="https://www.youtube.com/watch?v=TSsbCr9V2_0" target="_blank" rel="noopener noreferrer">Light Is Medicine Podcast &#8599;</a>
+              </div>
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- 8. FINAL BLOCK: PERSONAL NOTE, PHOTO, APPLICATION FORM & SOCIAL LINKS -->
+    <!-- 8. FINAL BLOCK: PERSONAL NOTE, WARM PORTRAIT, SMART FORM + AUTO-RESPONSE -->
     <section class="section section--apply" id="apply">
       <div class="container apply-grid">
         <div class="apply-personal">
           <div class="apply-portrait">
             <picture>
               <source srcset="assets/img/portrait-tali.webp" type="image/webp">
-              <img src="assets/img/portrait-tali.jpg" alt="Dr. Tali Arviv, MD smiling warmly in a white tailored blazer" width="880" height="1100" loading="lazy" decoding="async">
+              <img src="assets/img/portrait-tali.jpg" alt="Dr. Tali Arviv, MD smiling warmly in a white tailored blazer" width="880" height="1100" loading="eager" decoding="sync">
             </picture>
           </div>
           <blockquote class="apply-quote">
@@ -711,11 +777,14 @@
           </div>
 
           <form class="lead-form" id="trainingForm" novalidate>
-            <!-- Honeypot anti-spam -->
-            <input type="text" name="_honey" tabindex="-1" autocomplete="off" class="sr-only" aria-hidden="true">
+            <!-- Anti-spam honeypot + hidden timestamp guard -->
+            <div class="sr-only" aria-hidden="true">
+              <label for="leadWebsite">Leave this field empty</label>
+              <input type="text" id="leadWebsite" name="_honey" tabindex="-1" autocomplete="off">
+            </div>
 
             <!-- Role Switcher (Provider vs Clinic Owner) -->
-            <fieldset class="role-fieldset">
+            <fieldset class="role-fieldset" id="roleFieldset" data-joint-owners-only>
               <legend class="field-label">Who are you?</legend>
               <div class="role-toggle" role="radiogroup" aria-label="Select your role">
                 <label class="role-option">
@@ -726,7 +795,7 @@
                   </span>
                 </label>
                 <label class="role-option">
-                  <input type="radio" name="role" value="Clinic / MedSpa Owner (Joint Program with Dr. Larisa Berdnikova)" data-role-key="owner">
+                  <input type="radio" name="role" value="Clinic / MedSpa Owner" data-role-key="owner">
                   <span>
                     <strong>Clinic / MedSpa Owner</strong>
                     <small>Joint owner program</small>
@@ -749,7 +818,7 @@
 
             <!-- Conditional Owner Note -->
             <div class="owner-note" id="ownerNoteBox" hidden>
-              <strong>Joint Program for Clinic Owners:</strong> Inquiry routed for the joint program by Dr. Tali Arviv, MD &amp; Dr. Larisa Berdnikova, MD (MedBusinessAcademy).
+              <strong>Clinic / MedSpa Owner:</strong> Your inquiry will be tagged as <em>Clinic / MedSpa Owner</em> for the joint program with Dr. Tali Arviv, MD &amp; Dr. Larisa Berdnikova, MD (MedBusinessAcademy).
             </div>
 
             <div class="field-group">
@@ -775,17 +844,18 @@
             </button>
 
             <p class="form-footnote">
-              Sent directly to <strong>drarviv@medspa-institute.com</strong>. We respond within one business day. Prefer to call? <a href="tel:+18139188888">(813) 918-8888</a>.
+              Sent directly to <strong>drarviv@medspa-institute.com</strong> with an automatic confirmation email sent to you. Prefer to call? <a href="tel:+18139188888">(813) 918-8888</a>.
             </p>
           </form>
 
-          <!-- Instant Confirmation + Failsafe Fallback -->
+          <!-- Thank-You Confirmation Screen -->
           <div class="form-success" id="formSuccess" role="status" aria-live="polite" hidden>
             <div class="form-success__icon" aria-hidden="true">&#10003;</div>
-            <h3 id="successHeading">Thank you &mdash; your inquiry is ready!</h3>
+            <h3 id="successHeading">Thank you &mdash; inquiry received</h3>
             <p id="successBody"></p>
+            <dl class="success-summary" id="successSummary"></dl>
             <div class="form-success__actions">
-              <a class="btn btn--primary" id="mailtoFallback" href="mailto:drarviv@medspa-institute.com">Send Copy via Email App</a>
+              <a class="btn btn--primary" id="mailtoFallback" href="mailto:drarviv@medspa-institute.com">Open Copy in Email App</a>
               <a class="btn btn--outline-dark" href="tel:+18139188888">Call (813) 918-8888</a>
             </div>
             <button class="text-link form-reset-btn" id="resetFormBtn" type="button">Submit another inquiry</button>
@@ -796,16 +866,16 @@
 
   </main>
 
-  <!-- FOOTER & SOCIAL CHANNELS -->
+  <!-- FOOTER & UNIFORM SOCIAL GRID -->
   <footer class="site-footer">
     <div class="container">
       <div class="socials-bar">
         <div class="socials-bar__lead">
           <span class="brand__name">Dr. Tali Arviv, MD</span>
-          <p>Follow daily clinical insights, anatomy tips, and hands-on training updates.</p>
+          <p>Follow daily clinical insights, anatomy tips, and live-patient training updates.</p>
         </div>
 
-        <div class="socials-pills" aria-label="Social media and official links">
+        <div class="socials-grid" aria-label="Social media and official links">
           <a class="social-pill" href="https://www.instagram.com/drtaliarviv/" target="_blank" rel="noopener noreferrer">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
             <span>@drtaliarviv</span>
@@ -813,10 +883,6 @@
           <a class="social-pill" href="https://medspa-institute.com/" target="_blank" rel="noopener noreferrer">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
             <span>MedSpa Institute</span>
-          </a>
-          <a class="social-pill" href="https://www.instagram.com/medspa.institute/" target="_blank" rel="noopener noreferrer">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
-            <span>@medspa.institute</span>
           </a>
           <a class="social-pill" href="https://www.linkedin.com/in/tali-arviv-0a955732/" target="_blank" rel="noopener noreferrer">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
@@ -830,17 +896,25 @@
       </div>
 
       <div class="footer-bottom">
-        <p>&copy; 2026 Dr. Tali Arviv, MD &middot; Tampa &amp; Miami, Florida &middot; MedSpa Institute (FL CIE #12816 &amp; #12817).</p>
+        <p>&copy; 2026 Dr. Tali Arviv, MD &middot; Tampa &amp; Miami, Florida &middot; <a href="tel:+18139188888">(813) 918-8888</a> &middot; MedSpa Institute (FL CIE #12816 &amp; #12817).</p>
         <div class="footer-links">
+          <a href="https://www.instagram.com/medspa.institute/" target="_blank" rel="noopener noreferrer">@medspa.institute</a>
           <a href="https://medspa-institute.com/studio" target="_blank" rel="noopener noreferrer">MSI Studio</a>
           <a href="https://360surgerycenter.com/" target="_blank" rel="noopener noreferrer">360 Surgery Center</a>
-          <a href="https://arvivaesthetics.com/" target="_blank" rel="noopener noreferrer">Well Labs+ Medspa</a>
           <a href="https://drtaliarviv.com/" target="_blank" rel="noopener noreferrer">drtaliarviv.com</a>
         </div>
       </div>
     </div>
   </footer>
 
-  <script src="app.js?v=20261228" defer></script>
+  <!-- Sticky Mobile Bottom CTA Bar (Part 2 Item 1) -->
+  <div class="mobile-sticky-bar" id="mobileStickyBar" aria-label="Quick training actions">
+    <a class="mobile-sticky-bar__call" href="tel:+18139188888" aria-label="Call (813) 918-8888">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+    </a>
+    <a class="btn btn--primary mobile-sticky-bar__cta" href="#apply" data-select-role="provider">Apply for Training</a>
+  </div>
+
+  <script src="app.js?v=20261228b" defer></script>
 </body>
 </html>
