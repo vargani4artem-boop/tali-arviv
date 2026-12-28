@@ -318,26 +318,52 @@
       if (mailtoFallback) mailtoFallback.href = mailtoUrl;
 
       let deliveredViaAjax = false;
+      const controller = typeof AbortController !== 'undefined' ? new AbortController() : null;
+      const timeoutId = controller ? setTimeout(() => controller.abort(), 6000) : null;
+
       try {
-        const res = await fetch(FORMSUBMIT_ENDPOINT, {
-          method: 'POST',
-          headers: {
-            'Content-Type': 'application/json',
-            'Accept': 'application/json'
-          },
-          body: JSON.stringify({
+        let endpoint = FORMSUBMIT_ENDPOINT;
+        let payload = {
+          applicant_type: roleTag,
+          name,
+          program,
+          phone,
+          email,
+          _replyto: email,
+          _subject: subject,
+          _template: 'table',
+          _captcha: 'false',
+          _autoresponse: autoResponseText,
+          source_url: window.location.href
+        };
+
+        if (cfg.customFormEndpoint) {
+          endpoint = cfg.customFormEndpoint;
+        } else if (cfg.web3formsKey) {
+          endpoint = 'https://api.web3forms.com/submit';
+          payload = {
+            access_key: cfg.web3formsKey,
+            subject,
+            from_name: 'Dr. Tali Arviv Training Site',
+            replyto: email,
             applicant_type: roleTag,
             name,
             program,
             phone,
             email,
-            _replyto: email,
-            _subject: subject,
-            _template: 'table',
-            _captcha: 'false',
-            _autoresponse: autoResponseText,
+            autoresponse: autoResponseText,
             source_url: window.location.href
-          })
+          };
+        }
+
+        const res = await fetch(endpoint, {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            'Accept': 'application/json'
+          },
+          body: JSON.stringify(payload),
+          signal: controller ? controller.signal : undefined
         });
         if (res.ok) {
           const data = await res.json().catch(() => ({}));
@@ -347,6 +373,8 @@
         }
       } catch {
         deliveredViaAjax = false;
+      } finally {
+        if (timeoutId) clearTimeout(timeoutId);
       }
 
       trackEvent('generate_lead', { role: roleTag, program });

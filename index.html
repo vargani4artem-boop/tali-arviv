@@ -39,15 +39,18 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"></noscript>
 
-  <link rel="stylesheet" href="styles.css?v=20261228b">
+  <link rel="stylesheet" href="styles.css?v=20261228c">
 
-  <!-- Site Feature & Analytics Config
-       Set showJointOwnersProgram to false to hide the unconfirmed Joint Clinic Owners block everywhere in 1 line -->
+  <!-- Site Feature, Form Relay & Analytics Config
+       - Set showJointOwnersProgram to false to hide the Joint Clinic Owners block everywhere in 1 line
+       - Paste web3formsKey (free key for drarviv@medspa-institute.com) or customFormEndpoint for instant server delivery -->
   <script>
     window.TALI_SITE_CONFIG = {
       showJointOwnersProgram: true,
-      ga4Id: "",        // e.g. "G-XXXXXXXXXX"
-      metaPixelId: ""   // e.g. "123456789012345"
+      web3formsKey: "",          // e.g. "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx"
+      customFormEndpoint: "",    // optional custom JSON POST relay (e.g. gateway.php)
+      ga4Id: "",                 // e.g. "G-XXXXXXXXXX"
+      metaPixelId: ""            // e.g. "123456789012345"
     };
   </script>
 
@@ -915,6 +918,6 @@
     <a class="btn btn--primary mobile-sticky-bar__cta" href="#apply" data-select-role="provider">Apply for Training</a>
   </div>
 
-  <script src="app.js?v=20261228b" defer></script>
+  <script src="app.js?v=20261228c" defer></script>
 </body>
 </html>
