@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vargani4artem-boop.github.io/tali-arviv/sitemap.xml
